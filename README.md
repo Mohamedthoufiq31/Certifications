@@ -102,3 +102,30 @@ These certifications reflect my commitment to continuously improving my technica
 - Ansible
 
 ---
+<h2 align="center">🤝 Connect With Me</h2>
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/mohamed-thoufiq-3665ba255">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:thoufiqm452@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Mohamedthoufiq31">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+⭐ **Thank you for visiting my Certifications Repository!**
+
+*Continuous learning is the foundation of Cloud & DevOps excellence.*
+
+</p>
