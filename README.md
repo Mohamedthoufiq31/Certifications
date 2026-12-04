@@ -28,6 +28,7 @@ These certifications reflect my commitment to continuously improving my technica
 
 | Certification | Provider | Domain |
 |---------------|----------|--------|
+| ☁️ AWS Certified Solutions Architect – Associate (SAA-C03) | Amazon Web Services | Cloud Architecture |
 | ☁️ AWS Cloud Practitioner Essentials | Amazon Web Services | Cloud Computing |
 | ☁️ AWS SimuLearn – Cloud Practitioner | Amazon Web Services | Cloud Computing |
 | 🌐 Networking Basics | Cisco Networking Academy | Networking |
